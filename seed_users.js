@@ -4,8 +4,8 @@ const bcrypt = require('bcryptjs');
 const User = require('./models/User');
 
 const usersToSeed = [
-    { phone: '9876543210', password: 'password123' },
-    { phone: '1234567890', password: 'password456' }
+    { phone: '9245119561', password: '16091974' },
+    { phone: '8122889561', password: 'password456' }
 ];
 
 async function seedUsers() {
